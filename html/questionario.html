@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Fale com a BlackFeather Coffee — dúvidas, encomendas e parcerias."
+    />
+    <title>Contato — BlackFeather Coffee</title>
+    <link
+      rel="icon"
+      type="image/x-icon"
+      href="../imgs/NoBackground/Ícone_Branco_de_Pássaro_Minimalista-removebg-preview.png"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/base.css" />
+    <link rel="stylesheet" href="../css/questionario.css" />
+  </head>
+
+  <body>
+    <a href="#inicio" class="pularConteudo">Pular para o conteúdo</a>
+
+    <header class="topo">
+      <a href="./index.html" class="marca">
+        <img href="./home.html"
+          class="marcaIcone"
+          src="../imgs/favicon_io/favicon-32x32.png"
+          alt="Logo BlackFeather"
+        />
+        <span class="marcaTexto">
+          <a class="marcaNome" href="./home.html">BlackFeather</a>
+          <span class="marcaSub">COFFEE</span>
+        </span>
+      </a>
+
+      <input type="checkbox" id="menuToggle" class="menuToggle" />
+      <label for="menuToggle" class="menuBotao">
+        <span class="menuIcone" aria-hidden="true"></span>
+        <span class="textoOculto">Abrir menu</span>
+      </label>
+
+      <nav class="menu" aria-label="Navegação principal">
+        <a href="./index.html#inicio">Início</a>
+        <a href="./index.html#experiencia">Experiência</a>
+        <a href="./index.html#cardapio">Cardápio</a>
+        <a href="./index.html#sobre">Sobre</a>
+        <a href="#" aria-current="page">Contato</a>
+      </nav>
+
+      <div class="acoesTopo">
+        <a href="./encomendas.html" class="btnTopo">Encomendas</a>
+      </div>
+    </header>
+
+    <button class="carrinho" id="carrinho" aria-label="Abrir carrinho">
+      
+
+      <span class="carrinhoQtd" id="carrinhoQtd" hidden>0</span>
+    </button>
+
+    <main class="principal">
+      <section class="topoContato" id="inicio">
+        <span class="rotulo">Fale com a gente</span>
+        <h1>Vamos conversar sobre café.</h1>
+        <p>
+          Tem uma dúvida, uma ideia de encomenda especial ou quer trazer a
+          BlackFeather para o seu negócio? Preencha o formulário abaixo e
+          responderemos em até um dia útil.
+        </p>
+      </section>
+
+      <section class="areaContato">
+        <form
+          class="formContato"
+          action="mailto:seuemail@exemplo.com"
+          method="post"
+          enctype="text/plain"
+        >
+          <div class="linhaForm">
+            <div class="campo">
+              <label for="nome">Nome</label>
+              <input
+                type="text"
+                id="nome"
+                name="nome"
+                autocomplete="name"
+                placeholder="Como podemos te chamar?"
+                required
+              />
+            </div>
+            <div class="campo">
+              <label for="email">E-mail</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                autocomplete="email"
+                placeholder="voce@exemplo.com"
+                required
+              />
+            </div>
+          </div>
+
+          <div class="linhaForm">
+            <div class="campo">
+              <label for="telefone">Telefone</label>
+              <input
+                type="tel"
+                id="telefone"
+                name="telefone"
+                autocomplete="tel"
+                placeholder="(11) 90000-0000"
+              />
+            </div>
+            <div class="campo">
+              <label for="assunto">Assunto</label>
+              <select id="assunto" name="assunto" required>
+                <option value="">Selecione uma opção</option>
+                <option value="duvida">Dúvida sobre produtos</option>
+                <option value="encomenda">Encomenda</option>
+                <option value="parceria">Parceria / revenda</option>
+                <option value="outro">Outro</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="campo">
+            <label for="mensagem">Mensagem</label>
+            <textarea
+              id="mensagem"
+              name="mensagem"
+              rows="6"
+              placeholder="Conte para a gente o que você precisa..."
+              required
+            ></textarea>
+          </div>
+
+          <div class="campo campoCheck">
+            <label>
+              <input type="checkbox" name="newsletter" value="sim" />
+              Quero receber novidades e lançamentos da BlackFeather
+            </label>
+          </div>
+
+          <button type="submit" class="botao">Enviar mensagem</button>
+        </form>
+
+        <aside class="infoContato">
+          <div class="blocoInfo">
+            <span class="rotulo">Onde estamos</span>
+            <p>Rua lega<br />cafelandia — cafe<br />CEP 4002-8922</p>
+          </div>
+          <div class="blocoInfo">
+            <span class="rotulo">Horário</span>
+            <p>Segunda a sexta · 8h às 16h<br />Sábado · 9h às 15h</p>
+          </div>
+          <div class="blocoInfo">
+            <span class="rotulo">Contato direto</span>
+            <p>
+              <a href="mailto:seuemail@exemplo.com" class="linkTexto">
+                BlackFeather@gmail.com
+                <span aria-hidden="true">→</span>
+              </a>
+            </p>
+          </div>
+        </aside>
+      </section>
+    </main>
+
+    <footer class="rodape">
+      <div class="rodapeConteudo">
+        <div class="rodapeMarca">
+          <img
+            class="marcaIcone"
+            src="../imgs/favicon_io/favicon-32x32.png"
+            alt="Logo BlackFeather"
+          />
+          <span class="marcaNome">BlackFeather</span>
+          <span class="marcaSub">COFFEE</span>
+        </div>
+        <p>Um café especial para todas as ocasiões.</p>
+        <a href="./encomendas.html" class="rodapeLink">Encomendas</a>
+        <div class="redes">
+          <a href="#" aria-label="Instagram">
+            <img src="../imgs/icons/instagram (white).png" alt="" />
+            Instagram
+          </a>
+          <a href="#" aria-label="Twitter">
+            <img src="../imgs/icons/twitter (white).png" alt="" />
+            Twitter
+          </a>
+          <a href="#" aria-label="WhatsApp">
+            <img src="../imgs/icons/whatsapp (white).png" alt="" />
+            WhatsApp
+          </a>
+          <a href="mailto:seuemail@exemplo.com" aria-label="Email">
+            <img src="../imgs/icons/envelope white.png" alt="" />
+            Email
+          </a>
+        </div>
+      </div>
+      <div class="rodapeBase">
+        <span class="direitos">© 2026 BlackFeather Coffee</span>
+      </div>
+    </footer>
+
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>

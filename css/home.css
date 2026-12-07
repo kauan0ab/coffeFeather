@@ -1,0 +1,199 @@
+
+.destaque {
+  min-height: calc(100vh - var(--alturaTopo));
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  border-bottom: 1px solid var(--border);
+}
+
+.destaqueConteudo {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 6rem 7vw 6rem 8vw;
+}
+
+.destaque h1 {
+  max-width: 650px;
+  font-family: var(--font-title);
+  font-size: clamp(3.5rem, 6vw, 6.5rem);
+  font-weight: 500;
+  line-height: 0.95;
+}
+.destaque h1 span { display: block; color: var(--coffee); }
+
+.destaqueConteudo > p {
+  max-width: 520px;
+  margin-top: 1.75rem;
+  color: var(--text-muted);
+  font-size: 1.05rem;
+}
+
+.destaqueAcoes {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  margin-top: 2.5rem;
+}
+
+.destaqueLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  transition: color 0.3s ease;
+}
+.destaqueLink:hover { color: var(--cream); }
+
+.destaqueImagem {
+  position: relative;
+  min-height: 650px;
+  overflow: hidden;
+  background: var(--brown-dark) url("../imgs/hero.jpg") center/cover no-repeat;
+}
+
+.destaqueSombra {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    var(--black) 0%,
+    rgba(17, 16, 14, 0.35) 40%,
+    rgba(17, 16, 14, 0.05) 100%
+  );
+}
+
+.experiencia { padding: 8rem 8vw; }
+
+.gradeExperiencia {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.cardExperiencia {
+  position: relative;
+  min-height: 320px;
+  padding: 2.5rem;
+  border-right: 1px solid var(--border);
+  transition: background 0.4s ease, transform 0.4s var(--ease);
+}
+.cardExperiencia:last-child { border-right: 0; }
+.cardExperiencia:hover { background: var(--black-light); transform: translateY(-2px); }
+.cardExperiencia.destacado { background: var(--brown-dark); }
+
+.numCard {
+  position: absolute;
+  top: 2rem;
+  right: 2rem;
+  color: var(--text-faint);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+}
+
+.cardExperiencia h3 {
+  margin-bottom: 0.75rem;
+  font-family: var(--font-title);
+  font-size: 1.5rem;
+  font-weight: 500;
+}
+.cardExperiencia p {
+  max-width: 280px;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.sobre {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: 650px;
+  background: var(--cream);
+  color: var(--black);
+}
+
+.sobreImagem { min-height: 550px; overflow: hidden; }
+.sobreImagem img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: saturate(0.7);
+}
+
+.sobreConteudo {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 6rem 8vw;
+}
+.sobreConteudo .rotulo { color: var(--coffee); }
+.sobreConteudo h2 {
+  max-width: 550px;
+  font-family: var(--font-title);
+  font-size: clamp(2.5rem, 4vw, 4rem);
+  font-weight: 500;
+  line-height: 1.05;
+}
+.sobreConteudo p {
+  max-width: 550px;
+  margin-top: 1.25rem;
+  color: var(--dark-muted);
+  font-size: 0.95rem;
+}
+
+.chamada {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 8rem 5vw;
+  border-top: 1px solid var(--border);
+  background:
+    radial-gradient(ellipse at 50% 100%, rgba(138, 96, 67, 0.28) 0%, transparent 65%),
+    var(--brown-dark);
+  text-align: center;
+}
+.chamada h2 {
+  font-family: var(--font-title);
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  font-weight: 500;
+}
+.chamada p {
+  max-width: 560px;
+  margin-top: 0.75rem;
+  color: var(--text-muted);
+}
+#btnContato { margin-top: 25px; }
+
+@media (max-width: 950px) {
+  .destaque { grid-template-columns: 1fr; }
+  .destaqueConteudo { padding: 6rem 6vw; }
+  .destaqueImagem { min-height: 550px; }
+
+  .experiencia { padding: 6rem 6vw; }
+  .gradeExperiencia { grid-template-columns: 1fr; }
+  .cardExperiencia {
+    min-height: 250px;
+    border-right: 0;
+    border-bottom: 1px solid var(--border);
+  }
+  .cardExperiencia:last-child { border-bottom: 0; }
+  .cardExperiencia:hover { transform: none; }
+
+  .sobre { grid-template-columns: 1fr; }
+  .sobreImagem { min-height: 450px; }
+  .sobreConteudo { padding: 5rem 6vw; }
+}
+
+@media (max-width: 600px) {
+  .destaqueConteudo { padding: 5rem 5vw; }
+  .destaque h1 { font-size: 3.5rem; }
+  .destaqueAcoes { align-items: flex-start; flex-direction: column; }
+  .destaqueImagem { min-height: 420px; }
+  .experiencia { padding: 5rem 5vw; }
+  .cardExperiencia { padding: 2rem; }
+  .sobreConteudo { padding: 4rem 5vw; }
+  .sobreImagem { min-height: 350px; }
+  .chamada { padding: 6rem 5vw; }
+}
