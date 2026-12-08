@@ -1,0 +1,298 @@
+
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta
+      name="description"
+      content="BlackFeather Coffee — café especial, ambiente confortável e momentos sem pressa."
+    />
+
+    <title>BlackFeather Coffee</title>
+
+    <link
+      rel="icon"
+      type="image/x-icon"
+      href="../imgs/NoBackground/Ícone_Branco_de_Pássaro_Minimalista-removebg-preview.png"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="../css/base.css" />
+    <link rel="stylesheet" href="../css/home.css" />
+  </head>
+
+  <body>
+    <a href="#inicio" class="pularConteudo">
+      Pular para o conteúdo
+    </a>
+
+    <header class="topo">
+      <a href="./home.html" class="marca">
+        <img
+          class="marcaIcone"
+          src="../imgs/favicon_io/favicon-32x32.png"
+          alt="Logo BlackFeather"
+        />
+
+        <span class="marcaTexto">
+          <span class="marcaNome">BlackFeather</span>
+          <span class="marcaSub">COFFEE</span>
+        </span>
+      </a>
+
+      <input
+        type="checkbox"
+        id="menuToggle"
+        class="menuToggle"
+      />
+
+      <label for="menuToggle" class="menuBotao">
+        <span class="menuIcone" aria-hidden="true"></span>
+        <span class="textoOculto">Abrir menu</span>
+      </label>
+
+      <nav class="menu" aria-label="Navegação principal">
+        <a href="#inicio">Início</a>
+        <a href="#experiencia">Experiência</a>
+        <a href="#cardapio">Cardápio</a>
+        <a href="#sobre">Sobre</a>
+        <a href="./questionario.html">Contato</a>
+      </nav>
+
+      <div class="acoesTopo">
+        <a href="./encomendas.html" class="btnTopo">
+          Encomendas
+        </a>
+      </div>
+    </header>
+
+    <button
+      class="carrinho"
+      id="carrinho"
+      aria-label="Abrir carrinho"
+    >
+      <span class="carrinhoQtd" id="carrinhoQtd" hidden>0</span>
+    </button>
+
+    <main>
+      <!-- DESTAQUE -->
+      <section class="destaque" id="inicio">
+        <div class="destaqueConteudo">
+          <span class="rotulo">BlackFeather Coffee</span>
+
+          <h2>
+            Um café para
+            <span>relaxar.</span>
+          </h2>
+
+          <p>
+            Café especial, com grãos selecionados de qualidade.
+            Conheça mais sobre a nossa empresa abaixo.
+          </p>
+
+          <div class="destaqueAcoes">
+            <a href="#cardapio" class="botao">
+              Faça seu pedido
+
+              <img
+                class="ico"
+                src="../imgs/icons/seta-para-cima-direita.png"
+                alt=""
+              />
+            </a>
+
+            <a href="#experiencia" class="destaqueLink">
+              Conheça a experiência
+              <span aria-hidden="true">↓</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="destaqueImagem">
+          <img
+            src="../imgs/cafe/Image_6principal9yffx69yffx69yf.jpeg"
+            alt="Xícara de café com grãos de café ao lado"
+            class="imagem-principal"
+          />
+        </div>
+      </section>
+
+      <!-- SOBRE -->
+      <section class="sobre" id="sobre">
+        <div class="sobreImagem">
+        <img src="../imgs/cafe/kit_3_cafes_250g_saborizado_61_1_68daf400be68b0089b219d68b1e22046.webp"alt="Imagem de três pacotes de café saborizado"class="imagem-kit" />
+        </div>
+
+        <div class="sobreConteudo">
+          <span class="rotulo">Sobre a BlackFeather</span>
+
+          <h2>Um bom café começa pela escolha.</h2>
+
+          <p>
+            Na BlackFeather, selecionamos cafés para quem valoriza
+            qualidade, sabor e uma boa experiência em cada xícara.
+          </p>
+
+          <p>
+            Nossos cafés podem chegar até você para o seu momento
+            de todos os dias ou até o seu negócio, com opções para
+            consumo e revenda.
+          </p>
+
+          <a href="#cardapio" class="linkTexto">
+            Conheça mais sobre nossos cafés
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- EXPERIÊNCIA -->
+      <section class="experiencia" id="experiencia">
+        <div class="tituloSecao">
+          <span class="rotulo">A experiência</span>
+
+          <h2>Café para cada momento.</h2>
+
+          <p>
+            Do primeiro gole pela manhã à pausa no meio do dia,
+            acreditamos que um bom café transforma momentos simples
+            em experiências que valem a pena.
+          </p>
+        </div>
+
+        <div class="gradeExperiencia">
+          <article class="cardExperiencia">
+            <span class="numCard">01</span>
+
+            <img
+              class="marcaIcone"
+              src="../imgs/favicon_io/favicon-32x32.png"
+              alt=""
+            />
+
+            <h3>Café extraordinário</h3>
+
+            <p>
+              Nossa seleção mais exclusiva. Grãos excepcionais,
+              aromas marcantes e sabores complexos para quem busca
+              uma experiência única em cada xícara.
+            </p>
+          </article>
+
+          <article class="cardExperiencia destacado">
+            <span class="numCard">02</span>
+
+            <img
+              class="marcaIcone"
+              src="../imgs/favicon_io/favicon-32x32.png"
+              alt=""
+            />
+
+            <h3>Café especial</h3>
+
+            <p>
+              Equilíbrio entre qualidade e personalidade. Cafés
+              cuidadosamente selecionados, com aromas agradáveis
+              e sabores que tornam cada momento especial.
+            </p>
+          </article>
+
+          <article class="cardExperiencia">
+            <span class="numCard">03</span>
+
+            <img
+              class="marcaIcone"
+              src="../imgs/favicon_io/favicon-32x32.png"
+              alt=""
+            />
+
+            <h3>Café gourmet</h3>
+
+            <p>
+              Qualidade para todos os dias. Cafés de sabor
+              equilibrado e aroma envolvente, perfeitos para
+              acompanhar sua rotina.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- CHAMADA -->
+      <section class="chamada">
+        <h2>Dúvidas?</h2>
+
+        <p>
+          Caso tenha dúvidas sobre nossa empresa ou produtos,
+          pode entrar em contato conosco pelo botão abaixo.
+        </p>
+
+        <a
+          class="botao"
+          href="./questionario.html"
+          id="btnContato"
+        >
+          Contato
+        </a>
+      </section>
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer class="rodape">
+      <div class="rodapeConteudo">
+        <div class="rodapeMarca">
+          <img
+            class="marcaIcone"
+            src="../imgs/favicon_io/favicon-32x32.png"
+            alt="Logo BlackFeather"
+          />
+
+          <span class="marcaNome">BlackFeather</span>
+          <span class="marcaSub">COFFEE</span>
+        </div>
+
+        <p>Um café especial para todas as ocasiões.</p>
+
+        <a href="./encomendas.html" class="rodapeLink">
+          Encomendas
+        </a>
+
+        <div class="redes">
+          <a href="#" aria-label="Instagram">
+            <img src="../imgs/icons/instagram (white).png" alt="" />
+            Instagram
+          </a>
+
+          <a href="#" aria-label="Twitter">
+            <img src="../imgs/icons/twitter (white).png" alt="" />
+            Twitter
+          </a>
+
+          <a href="#" aria-label="WhatsApp">
+            <img src="../imgs/icons/whatsapp (white).png" alt="" />
+            WhatsApp
+          </a>
+
+          <a href="mailto:seuemail@exemplo.com" aria-label="Email">
+            <img src="../imgs/icons/envelope white.png" alt="" />
+            Email
+          </a>
+        </div>
+      </div>
+
+      <div class="rodapeBase">
+        <span class="direitos">© 2026 BlackFeather Coffee</span>
+      </div>
+    </footer>
+
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
