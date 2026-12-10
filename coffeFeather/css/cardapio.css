@@ -1,0 +1,104 @@
+
+/* CARDÁPIO */
+
+.secao#cardapio {
+  padding: 8rem 8vw;
+  background: var(--black);
+  color: var(--cream);
+}
+
+#cardapio .tituloSecao {
+  max-width: 700px;
+  margin-bottom: 4rem;
+}
+
+#cardapio .tituloSecao h2 {
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  line-height: 1.05;
+}
+
+#cardapio .tituloSecao p {
+  max-width: 600px;
+  margin-top: 1rem;
+  color: var(--text-muted);
+}
+
+.listaProdutos {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+
+.cardProduto {
+  padding: 2rem;
+  background: var(--black-light);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.cardProduto:hover {
+  background: var(--brown-dark);
+  transform: translateY(-4px);
+}
+
+.cardProduto img {
+  width: 100%;
+  height: 280px;
+  object-fit: contain;
+  margin-bottom: 1.5rem;
+  border-radius: 50px;
+}
+
+.cardProduto h3 {
+  margin-bottom: 1rem;
+  color: cream;
+  font-size: 1.5rem;
+}
+
+.cardProduto p {
+  margin-bottom: 0.7rem;
+  color: cream;
+  font-size: 0.9rem;
+}
+
+.cardProduto .preco {
+  margin-top: 1.5rem;
+  color: cream;
+  font-size: 1.3rem;
+  font-weight: 700;
+}
+
+.cardProduto button {
+  display: block;
+  margin: 1rem auto 0;
+  padding: 0.9rem 3.5rem;
+  font-size: 1.1rem;
+  border: 0;
+  border-radius: 50px;
+  background: #d46926;
+  color: var(--cream);
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.cardProduto button:hover {
+  background: var(--brown);
+}
+
+@media (max-width: 950px) {
+  .listaProdutos {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .secao#cardapio {
+    padding: 5rem 5vw;
+  }
+
+  .listaProdutos {
+    grid-template-columns: 1fr;
+  }
+}
