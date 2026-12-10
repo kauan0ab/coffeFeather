@@ -1,11 +1,20 @@
-
-/* DESTAQUE */
-
 .destaque {
   min-height: calc(100vh - var(--alturaTopo));
-  display: grid;
-  grid-template-columns: 0.9fr 1.1fr;
+  display: flex;
+  align-items: center;
   border-bottom: 1px solid var(--border);
+  position: relative;
+  background-image:
+    linear-gradient(
+      to right,
+      var(--black) 0%,
+      rgba(17, 16, 14, 0.85) 40%,
+      transparent 100%
+    ),
+    url("../temp/BannerCoffe.png");
+  background-size: cover;
+  background-position: center right;
+  background-repeat: no-repeat;
 }
 
 .destaqueConteudo {
@@ -13,6 +22,8 @@
   flex-direction: column;
   justify-content: center;
   padding: 6rem 7vw 6rem 8vw;
+  max-width: 60%;
+  z-index: 2;
 }
 
 .destaque h2 {
@@ -55,45 +66,55 @@
   color: var(--cream);
 }
 
-/* IMAGEM PRINCIPAL */
-
-.destaqueImagem {
+.sobre {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
   min-height: 650px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  overflow: hidden;
-  background: var(--brown-dark);
-}
-
-.imagem-principal {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  display: block;
-}
-
-/* Separação das imagens */
-
-.destaqueImagem {
-  margin: 16px;
-  border-radius: 12px;
-  overflow: hidden;
-  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: var(--cream);
+  color: var(--black);
 }
 
 .sobreImagem {
   margin: 16px;
+  min-height: 550px;
   border-radius: 12px;
   overflow: hidden;
   border: 1px solid rgba(0, 0, 0, 0.10);
 }
 
 .sobreImagem img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: saturate(0.7);
   border-radius: 12px;
 }
 
-/* EXPERIÊNCIA */
+.sobreConteudo {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 6rem 8vw;
+}
+
+.sobreConteudo .rotulo {
+  color: var(--coffee);
+}
+
+.sobreConteudo h2 {
+  max-width: 550px;
+  font-family: var(--font-title);
+  font-size: clamp(2.5rem, 4vw, 4rem);
+  font-weight: 500;
+  line-height: 1.05;
+}
+
+.sobreConteudo p {
+  max-width: 550px;
+  margin-top: 1.25rem;
+  color: var(--dark-muted);
+  font-size: 0.95rem;
+}
 
 .experiencia {
   padding: 8rem 8vw;
@@ -124,7 +145,23 @@
 }
 
 .cardExperiencia.destacado {
-  background: var(--brown-dark);
+  background:
+    linear-gradient(
+      to bottom,
+      rgba(45, 33, 26, 0.78) 0%,
+      rgba(45, 33, 26, 0.94) 100%
+    ),
+    url("../temp/GraosDesenhados.jpg") center/cover no-repeat;
+}
+
+.cardExperiencia.destacado:hover {
+  background:
+    linear-gradient(
+      to bottom,
+      rgba(45, 33, 26, 0.68) 0%,
+      rgba(45, 33, 26, 0.88) 100%
+    ),
+    url("../temp/GraosDesenhados.jpg") center/cover no-repeat;
 }
 
 .numCard {
@@ -150,70 +187,20 @@
   font-size: 0.9rem;
 }
 
-/* SOBRE */
-
-.sobre {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  min-height: 650px;
-  background: var(--cream);
-  color: var(--black);
-}
-
-.sobreImagem {
-  min-height: 550px;
-  overflow: hidden;
-}
-
-.sobreImagem img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  filter: saturate(0.7);
-}
-
-.sobreConteudo {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  padding: 6rem 8vw;
-}
-
-.sobreConteudo .rotulo {
-  color: var(--coffee);
-}
-
-.sobreConteudo h2 {
-  max-width: 550px;
-  font-family: var(--font-title);
-  font-size: clamp(2.5rem, 4vw, 4rem);
-  font-weight: 500;
-  line-height: 1.05;
-}
-
-.sobreConteudo p {
-  max-width: 550px;
-  margin-top: 1.25rem;
-  color: var(--dark-muted);
-  font-size: 0.95rem;
-}
-
-/* CHAMADA */
-
 .chamada {
   display: flex;
   flex-direction: column;
   align-items: center;
   padding: 8rem 5vw;
   border-top: 1px solid var(--border);
-  background:
-    radial-gradient(
-      ellipse at 50% 100%,
-      rgba(138, 96, 67, 0.28) 0%,
-      transparent 65%
-    ),
-    var(--brown-dark);
   text-align: center;
+  background:
+    linear-gradient(
+      to bottom,
+      rgba(45, 33, 26, 0.85) 0%,
+      rgba(45, 33, 26, 0.95) 100%
+    ),
+    url("../temp/GraosDesenhados.jpg") center/cover no-repeat;
 }
 
 .chamada h2 {
@@ -232,19 +219,22 @@
   margin-top: 25px;
 }
 
-/* RESPONSIVIDADE */
-
 @media (max-width: 950px) {
   .destaque {
-    grid-template-columns: 1fr;
+    background-image:
+      linear-gradient(
+        to right,
+        var(--black) 0%,
+        rgba(17, 16, 14, 0.9) 60%,
+        rgba(17, 16, 14, 0.6) 100%
+      ),
+      url("../temp/BannerCoffe.png");
+    background-position: center;
   }
 
   .destaqueConteudo {
     padding: 6rem 6vw;
-  }
-
-  .destaqueImagem {
-    min-height: 550px;
+    max-width: 100%;
   }
 
   .experiencia {
@@ -280,10 +270,6 @@
   .sobreConteudo {
     padding: 5rem 6vw;
   }
-
-  .imagem-principal {
-    max-width: 100%;
-  }
 }
 
 @media (max-width: 600px) {
@@ -298,10 +284,6 @@
   .destaqueAcoes {
     align-items: flex-start;
     flex-direction: column;
-  }
-
-  .destaqueImagem {
-    min-height: 420px;
   }
 
   .experiencia {
@@ -323,5 +305,4 @@
   .chamada {
     padding: 6rem 5vw;
   }
-}
-
+} 
