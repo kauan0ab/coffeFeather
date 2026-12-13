@@ -201,7 +201,6 @@ textarea:focus-visible {
 .menu a:hover::after,
 .menu a[aria-current="page"]::after { width: 100%; }
 
-/* Hambúrguer */
 .menuToggle {
   position: absolute;
   width: 1px; height: 1px;
