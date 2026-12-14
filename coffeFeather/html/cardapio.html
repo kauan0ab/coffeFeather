@@ -56,18 +56,14 @@
       </nav>
 
       <div class="acoesTopo">
-        <a href="./encomendas.html" class="btnTopo">Encomendas</a>
+        <a href="./questionario.html" class="btnTopo">Encomendas</a>
       </div>
     </header>
 
-    <button class="carrinho" id="carrinho" aria-label="Abrir carrinho">
-      <img
-        class="redes"
-        src="../imgs/icons/shopping_cart.png"
-        alt="carrinho"
-      />
+    <a class="carrinho" href="./carrinho.html" aria-label="Abrir carrinho">
+      <img class="icoCarrinho" src="../imgs/icons/shopping_cart.png" alt="carrinho" />
       <span class="carrinhoQtd" id="carrinhoQtd" hidden>0</span>
-    </button>
+    </a>
 
     <main id="inicio" class="principal">
       <section class="secao" id="cardapio">
@@ -86,7 +82,7 @@
             ou seu comércio? Clique no botão abaixo.
           </p>
 
-          <a href="./encomendas.html" class="btnEncomendas">
+          <a href="./questionario.html" class="btnEncomendas">
             Pedidos maiores e eventos
             <span aria-hidden="true">→</span>
           </a>
@@ -109,7 +105,10 @@
               <p>Origem: Blend da casa</p>
               <p>O café que dá nome à casa — encorpado e marcante.</p>
               <p class="preco">R$ 45,00</p>
-              <button type="button">comprar</button>
+              <div class="cardProdutoAcoes">
+                <button type="button" class="btnAdicionar">Adicionar</button>
+                <button type="button" class="btnComprar">Comprar</button>
+              </div>
             </article>
 
             <article class="cardProduto" data-tipo="kit" data-linha="black">
@@ -117,19 +116,18 @@
               <img
                 class="cardImagem"
                 src="../imgs/cafe/KitCafeBlack.jpeg"
-                alt="Kit Black "
+                alt="Kit Black"
               />
               <h3>Kit Black</h3>
               <p>2x Café Black + caneca exclusiva + colher + sacolinha com grãos, cartão da empresa + copo de café.</p>
               <p class="preco">R$ 95,00</p>
-              <button type="button">comprar</button>
+              <div class="cardProdutoAcoes">
+                <button type="button" class="btnAdicionar">Adicionar</button>
+                <button type="button" class="btnComprar">Comprar</button>
+              </div>
             </article>
 
-            <article
-              class="cardProduto"
-              data-tipo="cafe"
-              data-linha="premium"
-            >
+            <article class="cardProduto" data-tipo="cafe" data-linha="premium">
               <img
                 class="cardImagem"
                 src="../imgs/cafe/CafeBlackWhiteColor.jpeg"
@@ -139,14 +137,13 @@
               <p>Origem: </p>
               <p>Conheça nosso café black, como uma versao mais acessivel, qualidade tão igual quanto a versão normal.</p>
               <p class="preco">R$ 40,00</p>
-              <button type="button">comprar</button>
-            </article>  
+              <div class="cardProdutoAcoes">
+                <button type="button" class="btnAdicionar">Adicionar</button>
+                <button type="button" class="btnComprar">Comprar</button>
+              </div>
+            </article>
 
-            <article
-              class="cardProduto"
-              data-tipo="cafe"
-              data-linha="tradicional"
-            >
+            <article class="cardProduto" data-tipo="cafe" data-linha="tradicional">
               <img
                 class="cardImagem"
                 src="../imgs/cafe/CafeBlackPremium.jpeg"
@@ -156,14 +153,13 @@
               <p>Origem: Brasil</p>
               <p>Versão premium do café Black, consistente, com os grãos especiais de mais alta qualidade.</p>
               <p class="preco">R$ 38,00</p>
-              <button type="button">comprar</button>
+              <div class="cardProdutoAcoes">
+                <button type="button" class="btnAdicionar">Adicionar</button>
+                <button type="button" class="btnComprar">Comprar</button>
+              </div>
             </article>
 
-            <article
-              class="cardProduto"
-              data-tipo="cafe"
-              data-linha="tradicional"
-            >
+            <article class="cardProduto" data-tipo="cafe" data-linha="tradicional">
               <img
                 class="cardImagem"
                 src="../imgs/cafe/CafeOriginal.jpeg"
@@ -173,14 +169,13 @@
               <p>Origem: Guatemala</p>
               <p>O tradicional café, equilibrado com torra media, otimo para qualquer ocacião.</p>
               <p class="preco">R$ 35,00</p>
-              <button type="button">comprar</button>
+              <div class="cardProdutoAcoes">
+                <button type="button" class="btnAdicionar">Adicionar</button>
+                <button type="button" class="btnComprar">Comprar</button>
+              </div>
             </article>
 
-            <article
-              class="cardProduto"
-              data-tipo="cafe"
-              data-linha="especial"
-            >
+            <article class="cardProduto" data-tipo="cafe" data-linha="especial">
               <img
                 class="cardImagem"
                 src="../imgs/cafe/cafeOriginalWhiteColor.jpeg"
@@ -190,16 +185,13 @@
               <p>Origem: Etiópia</p>
               <p>Notas florais e cítricas — microlote limitado.</p>
               <p class="preco">R$ 52,00</p>
-              <button type="button">comprar</button>
+              <div class="cardProdutoAcoes">
+                <button type="button" class="btnAdicionar">Adicionar</button>
+                <button type="button" class="btnComprar">Comprar</button>
+              </div>
             </article>
 
-           
-
-            <article
-              class="cardProduto"
-              data-tipo="cafe"
-              data-linha="tradicional"
-            >
+            <article class="cardProduto" data-tipo="cafe" data-linha="tradicional">
               <img
                 class="cardImagem"
                 src="../imgs/cafe/cafeDescafeinado.jpeg"
@@ -209,14 +201,13 @@
               <p>Origem: Brasil</p>
               <p>Todo o sabor do café, sem a cafeína.</p>
               <p class="preco">R$ 42,00</p>
-              <button type="button">comprar</button>
+              <div class="cardProdutoAcoes">
+                <button type="button" class="btnAdicionar">Adicionar</button>
+                <button type="button" class="btnComprar">Comprar</button>
+              </div>
             </article>
 
-            <article
-              class="cardProduto"
-              data-tipo="cafe"
-              data-linha="especial"
-            >
+            <article class="cardProduto" data-tipo="cafe" data-linha="especial">
               <img
                 class="cardImagem"
                 src="../imgs/cafe/CafeDoce.jpeg"
@@ -226,14 +217,13 @@
               <p>Origem: Blend Especial</p>
               <p>Notas adocicadas naturais e aroma marcante.</p>
               <p class="preco">R$ 39,00</p>
-              <button type="button">comprar</button>
+              <div class="cardProdutoAcoes">
+                <button type="button" class="btnAdicionar">Adicionar</button>
+                <button type="button" class="btnComprar">Comprar</button>
+              </div>
             </article>
 
-            <article
-              class="cardProduto"
-              data-tipo="cafe"
-              data-linha="tradicional"
-            >
+            <article class="cardProduto" data-tipo="cafe" data-linha="tradicional">
               <img
                 class="cardImagem"
                 src="../imgs/cafe/CafeOriginal.jpeg"
@@ -243,14 +233,13 @@
               <p>Origem: Brasil</p>
               <p>O clássico tradicional que você conhece.</p>
               <p class="preco">R$ 36,00</p>
-              <button type="button">comprar</button>
+              <div class="cardProdutoAcoes">
+                <button type="button" class="btnAdicionar">Adicionar</button>
+                <button type="button" class="btnComprar">Comprar</button>
+              </div>
             </article>
 
-            <article
-              class="cardProduto"
-              data-tipo="cafe"
-              data-linha="premium"
-            >
+            <article class="cardProduto" data-tipo="cafe" data-linha="premium">
               <img
                 class="cardImagem"
                 src="../imgs/cafe/cafeOriginalWhiteColor.jpeg"
@@ -260,14 +249,13 @@
               <p>Origem: Brasil</p>
               <p>Torra clara, perfeito para métodos coados.</p>
               <p class="preco">R$ 48,00</p>
-              <button type="button">comprar</button>
+              <div class="cardProdutoAcoes">
+                <button type="button" class="btnAdicionar">Adicionar</button>
+                <button type="button" class="btnComprar">Comprar</button>
+              </div>
             </article>
 
-            <article
-              class="cardProduto"
-              data-tipo="kit"
-              data-linha="especial"
-            >
+            <article class="cardProduto" data-tipo="kit" data-linha="especial">
               <img
                 class="cardImagem"
                 src="../imgs/cafe/kitCafeMarrom.jpeg"
@@ -277,90 +265,33 @@
               <p>1x Café + caneca + colher + cartão</p>
               <p>Uma opção elegante para presentear.</p>
               <p class="preco">R$ 120,00</p>
-              <button type="button">comprar</button>
+              <div class="cardProdutoAcoes">
+                <button type="button" class="btnAdicionar">Adicionar</button>
+                <button type="button" class="btnComprar">Comprar</button>
+              </div>
             </article>
           </div>
 
           <aside class="filtros" role="group" aria-label="Filtrar cardápio">
             <div class="filtrosGrupo">
               <span class="filtrosRotulo">Tipo</span>
-              <button
-                type="button"
-                class="filtro is-active"
-                data-filtro-tipo="todos"
-                aria-pressed="true"
-              >
-                Todos
-              </button>
-              <button
-                type="button"
-                class="filtro"
-                data-filtro-tipo="cafe"
-                aria-pressed="false"
-              >
-                Cafés
-              </button>
-              <button
-                type="button"
-                class="filtro"
-                data-filtro-tipo="kit"
-                aria-pressed="false"
-              >
-                Kits
-              </button>
+              <button type="button" class="filtro is-active" data-filtro-tipo="todos" aria-pressed="true">Todos</button>
+              <button type="button" class="filtro" data-filtro-tipo="cafe" aria-pressed="false">Cafés</button>
+              <button type="button" class="filtro" data-filtro-tipo="kit" aria-pressed="false">Kits</button>
             </div>
 
             <div class="filtrosGrupo">
               <span class="filtrosRotulo">Linha</span>
-              <button
-                type="button"
-                class="filtro is-active"
-                data-filtro-linha="todas"
-                aria-pressed="true"
-              >
-                Todas
-              </button>
-              <button
-                type="button"
-                class="filtro"
-                data-filtro-linha="black"
-                aria-pressed="false"
-              >
-                Black
-              </button>
-              <button
-                type="button"
-                class="filtro"
-                data-filtro-linha="premium"
-                aria-pressed="false"
-              >
-                Premium
-              </button>
-              <button
-                type="button"
-                class="filtro"
-                data-filtro-linha="tradicional"
-                aria-pressed="false"
-              >
-                Tradicional
-              </button>
-              <button
-                type="button"
-                class="filtro"
-                data-filtro-linha="especial"
-                aria-pressed="false"
-              >
-                Especial
-              </button>
+              <button type="button" class="filtro is-active" data-filtro-linha="todas" aria-pressed="true">Todas</button>
+              <button type="button" class="filtro" data-filtro-linha="black" aria-pressed="false">Black</button>
+              <button type="button" class="filtro" data-filtro-linha="premium" aria-pressed="false">Premium</button>
+              <button type="button" class="filtro" data-filtro-linha="tradicional" aria-pressed="false">Tradicional</button>
+              <button type="button" class="filtro" data-filtro-linha="especial" aria-pressed="false">Especial</button>
             </div>
           </aside>
         </div>
 
-        <p
-          class="contadorProdutos"
-          id="contadorProdutos"
-          aria-live="polite"
-        ></p>
+        <p class="contadorProdutos" id="contadorProdutos" aria-live="polite"></p>
       </section>
     </main>
 
@@ -377,7 +308,7 @@
         </div>
 
         <p>Um café especial para todas as ocasiões.</p>
-        <a href="./encomendas.html" class="rodapeLink">Encomendas</a>
+        <a href="./questionario.html" class="rodapeLink">Encomendas</a>
 
         <div class="redes">
           <a href="#" aria-label="Instagram">
@@ -404,59 +335,6 @@
       </div>
     </footer>
 
-    <script type="module" src="./src/main.js"></script>
-
-    <script>
-      const botoesTipo = document.querySelectorAll("[data-filtro-tipo]");
-      const botoesLinha = document.querySelectorAll("[data-filtro-linha]");
-      const cards = document.querySelectorAll(".cardProduto");
-      const contador = document.getElementById("contadorProdutos");
-      const estado = { tipo: "todos", linha: "todas" };
-
-      function aplicarFiltros() {
-        let visiveis = 0;
-        cards.forEach((card) => {
-          const okTipo =
-            estado.tipo === "todos" || card.dataset.tipo === estado.tipo;
-          const okLinha =
-            estado.linha === "todas" || card.dataset.linha === estado.linha;
-          const mostrar = okTipo && okLinha;
-          card.hidden = !mostrar;
-          if (mostrar) visiveis++;
-        });
-        if (contador) {
-          contador.textContent =
-            visiveis === 0
-              ? "Nenhum produto encontrado."
-              : visiveis + (visiveis === 1 ? " produto" : " produtos");
-        }
-      }
-
-      function ativarGrupo(botoes, ativo) {
-        botoes.forEach((b) => {
-          const ativoAgora = b === ativo;
-          b.classList.toggle("is-active", ativoAgora);
-          b.setAttribute("aria-pressed", String(ativoAgora));
-        });
-      }
-
-      botoesTipo.forEach((btn) => {
-        btn.addEventListener("click", () => {
-          estado.tipo = btn.dataset.filtroTipo;
-          ativarGrupo(botoesTipo, btn);
-          aplicarFiltros();
-        });
-      });
-
-      botoesLinha.forEach((btn) => {
-        btn.addEventListener("click", () => {
-          estado.linha = btn.dataset.filtroLinha;
-          ativarGrupo(botoesLinha, btn);
-          aplicarFiltros();
-        });
-      });
-
-      aplicarFiltros();
-    </script>
+    <script src="../javaScript/cardapio.js" defer></script>
   </body>
 </html>

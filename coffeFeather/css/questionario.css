@@ -1,8 +1,21 @@
-.topoContato {
-  max-width: 900px;
-  padding: 10rem 8vw 4rem;
+.principal{
+  min-height: calc(100vh - var(--alturaTopo));
+ padding: calc(10rem + var(--alturaTopo)) 8vw 4rem;  
   border-bottom: 1px solid var(--border);
+  position: relative;
+  background-image:
+    linear-gradient(
+      to right,
+      var(--black) 0%,
+      rgba(17, 16, 14, 0.85) 40%,
+      transparent 100%
+    ),
+    url("../imgs/covers/promotional_imgCoffe_cup.jpeg");
+  background-size: cover;
+  background-position: center right;
+  background-repeat: no-repeat;
 }
+
 .topoContato h1 {
   font-size: clamp(2.5rem, 5vw, 4.5rem);
   font-weight: 500;
