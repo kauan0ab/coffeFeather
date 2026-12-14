@@ -1,0 +1,231 @@
+.carrinhoSecao {
+  min-height: calc(100vh - 200px);
+}
+
+#carrinhoConteudo {
+  max-width: 900px;
+}
+
+.carrinhoLista {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.carrinhoItem {
+  display: grid;
+  grid-template-columns: 100px 1fr auto auto auto;
+  align-items: center;
+  gap: 1.25rem;
+  padding: 1rem;
+  background: var(--black-light);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  transition: background 0.3s ease;
+}
+
+.carrinhoItem:hover {
+  background: var(--brown-dark);
+}
+
+.carrinhoItemImagem {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.carrinhoItemInfo h3 {
+  font-size: 1.1rem;
+  color: var(--cream);
+  margin-bottom: 0.35rem;
+}
+
+.carrinhoItemPrecoUnit {
+  color: var(--text-muted);
+  font-size: 0.85rem;
+}
+
+.carrinhoItemControles {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.3rem 0.5rem;
+  background: var(--black);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+}
+
+.carrinhoBtnQtd {
+  width: 28px;
+  height: 28px;
+  border: none;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--cream);
+  font-size: 1.1rem;
+  display: grid;
+  place-items: center;
+  transition: background 0.2s ease;
+}
+
+.carrinhoBtnQtd:hover {
+  background: var(--brown);
+}
+
+.carrinhoItemQtd {
+  min-width: 24px;
+  text-align: center;
+  font-weight: 600;
+  color: var(--cream);
+}
+
+.carrinhoItemTotal {
+  font-weight: 700;
+  font-size: 1rem;
+  color: var(--cream);
+  min-width: 90px;
+  text-align: right;
+}
+
+.carrinhoBtnRemover {
+  padding: 0.4rem 0.85rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--text-muted);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  transition: color 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+}
+
+.carrinhoBtnRemover:hover {
+  color: var(--cream);
+  border-color: #b04a3a;
+  background: rgba(176, 74, 58, 0.15);
+}
+
+.carrinhoResumo {
+  margin-top: 2rem;
+  padding: 1.5rem;
+  background: var(--black-light);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+
+.carrinhoTotal {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 1.25rem;
+  border-bottom: 1px solid var(--border);
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--cream);
+}
+
+.carrinhoAcoes {
+  display: flex;
+  justify-content: flex-end;
+  gap: 1rem;
+  margin-top: 1.25rem;
+  flex-wrap: wrap;
+}
+
+.btnCarrinho {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.85rem 1.75rem;
+  border: none;
+  border-radius: 999px;
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease, color 0.3s ease;
+}
+
+.btnCarrinhoPrimario {
+  background: var(--coffee);
+  color: var(--white);
+}
+
+.btnCarrinhoPrimario:hover {
+  background: var(--brown);
+  transform: translateY(-2px);
+}
+
+.btnCarrinhoSecundario {
+  background: transparent;
+  border: 1px solid var(--border);
+  color: var(--cream);
+}
+
+.btnCarrinhoSecundario:hover {
+  background: var(--brown-dark);
+  border-color: var(--brown);
+}
+
+.carrinhoVazio {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 4rem 2rem;
+  background: var(--black-light);
+  border: 1px dashed var(--border);
+  border-radius: 10px;
+  text-align: center;
+}
+
+.carrinhoVazio p {
+  color: var(--text-muted);
+  font-size: 1rem;
+}
+
+@media (max-width: 700px) {
+  .carrinhoItem {
+    grid-template-columns: 80px 1fr;
+    grid-template-areas:
+      "imagem info"
+      "controles controles"
+      "total remover";
+    gap: 0.75rem 1rem;
+  }
+
+  .carrinhoItemImagem {
+    grid-area: imagem;
+    width: 80px;
+    height: 80px;
+  }
+
+  .carrinhoItemInfo {
+    grid-area: info;
+  }
+
+  .carrinhoItemControles {
+    grid-area: controles;
+    justify-self: start;
+  }
+
+  .carrinhoItemTotal {
+    grid-area: total;
+    text-align: left;
+  }
+
+  .carrinhoBtnRemover {
+    grid-area: remover;
+    justify-self: end;
+  }
+
+  .carrinhoAcoes {
+    flex-direction: column-reverse;
+  }
+
+  .btnCarrinho {
+    width: 100%;
+  }
+}

@@ -226,7 +226,29 @@
   font-size: 0.85rem;
   color: #d46926;
 }
+.cardProdutoAcoes {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
 
+.cardProdutoAcoes button {
+  flex: 1;
+  margin: 0;
+  padding: 0.8rem 1rem;
+  font-size: 0.95rem;
+}
+
+.cardProduto .btnAdicionar {
+  background: transparent;
+  border: 2px solid #d46926;
+  color: #d46926;
+}
+
+.cardProduto .btnAdicionar:hover {
+  background: #d46926;
+  color: var(--cream);
+}
 @media (max-width: 1100px) {
   .cardapioConteudo {
     grid-template-columns: 1fr 200px;
