@@ -1,6 +1,6 @@
 .principal{
   min-height: calc(100vh - var(--alturaTopo));
- padding: calc(10rem + var(--alturaTopo)) 8vw 4rem;  
+ padding: calc(2rem + var(--alturaTopo)) 8vw 4rem;  
   border-bottom: 1px solid var(--border);
   position: relative;
   background-image:

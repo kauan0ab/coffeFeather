@@ -43,15 +43,6 @@ h1, h2, h3 {
   line-height: 1.1;
 }
 
-a:focus-visible,
-button:focus-visible,
-input:focus-visible,
-select:focus-visible,
-textarea:focus-visible {
-  outline: 2px solid var(--coffee);
-  outline-offset: 3px;
-}
-
 .textoOculto {
   position: absolute;
   width: 1px; height: 1px;
@@ -61,17 +52,6 @@ textarea:focus-visible {
   white-space: nowrap;
   border: 0;
 }
-
-.pularConteudo {
-  position: absolute;
-  left: 1rem;
-  top: -100px;
-  padding: 0.75rem 1rem;
-  background: var(--white);
-  color: var(--black);
-  z-index: 100;
-}
-.pularConteudo:focus { top: 1rem; }
 
 .rotulo {
   display: block;
@@ -272,18 +252,11 @@ textarea:focus-visible {
 }
 .carrinho:hover { background: var(--brown); border-color: var(--brown); }
 
-.icoCarrinho {
-  width: 20px;
-  height: 20px;
-  object-fit: contain;
-  pointer-events: none;
-}
-
 .carrinhoQtd {
   position: absolute;
   top: -4px;
   right: -4px;
-  display: grid;
+  [hidden] { display: none; }
   place-items: center;
   width: 18px;
   height: 18px;

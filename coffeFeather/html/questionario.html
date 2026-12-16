@@ -3,40 +3,27 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-      name="description"
-      content="Fale com a BlackFeather Coffee — dúvidas, encomendas e parcerias."
-    />
+    <meta name="description" content="Fale com a BlackFeather Coffee — dúvidas, encomendas e parcerias." />
     <title>Contato — BlackFeather Coffee</title>
-    <link
-      rel="icon"
-      type="image/x-icon"
-      href="../imgs/NoBackground/Ícone_Branco_de_Pássaro_Minimalista-removebg-preview.png"
-    />
+
+    <link rel="icon" type="image/x-icon" href="../imgs/NoBackground/Ícone_Branco_de_Pássaro_Minimalista-removebg-preview.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
-      rel="stylesheet"
-    />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet" />
+
     <link rel="stylesheet" href="../css/base.css" />
     <link rel="stylesheet" href="../css/questionario.css" />
   </head>
 
   <body>
-  
     <header class="topo">
-      <a href="./index.html" class="marca">
-  <img
-    class="marcaIcone"
-    src="../imgs/favicon_io/favicon-32x32.png"
-    alt="Logo BlackFeather"
-  />
-  <span class="marcaTexto">
-    <span class="marcaNome">BlackFeather</span>
-    <span class="marcaSub">COFFEE</span>
-  </span>
-</a>
+      <a href="./index.html#inicio" class="marca">
+        <img class="marcaIcone" src="../imgs/favicon_io/favicon-32x32.png" alt="Logo BlackFeather" />
+        <span class="marcaTexto">
+          <span class="marcaNome">BlackFeather</span>
+          <span class="marcaSub">COFFEE</span>
+        </span>
+      </a>
 
       <input type="checkbox" id="menuToggle" class="menuToggle" />
       <label for="menuToggle" class="menuBotao">
@@ -47,7 +34,7 @@
       <nav class="menu" aria-label="Navegação principal">
         <a href="./index.html#inicio">Início</a>
         <a href="./index.html#experiencia">Experiência</a>
-        <a href="./index.html#cardapio">Cardápio</a>
+        <a href="./cardapio.html">Cardápio</a>
         <a href="./index.html#sobre">Sobre</a>
         <a href="./questionario.html" aria-current="page">Contato</a>
       </nav>
@@ -56,11 +43,10 @@
         <a href="./questionario.html" class="btnTopo">Encomendas</a>
       </div>
     </header>
-
-    <button class="carrinho" id="carrinho" aria-label="Abrir carrinho">
-      <img class="redes" src="../imgs/icons/shopping_cart.png" alt="carrinho">
+    <a class="carrinho" href="./carrinho.html" aria-label="Abrir carrinho">
+      <img class="icoCarrinho" src="../imgs/icons/shopping_cart.png" alt="carrinho" />
       <span class="carrinhoQtd" id="carrinhoQtd" hidden>0</span>
-    </button>
+    </a>
 
     <main class="principal">
       <section class="topoContato" id="inicio">
@@ -76,45 +62,28 @@
       <section class="areaContato">
         <form
           class="formContato"
-          action="mailto:seuemail@exemplo.com"
+          action="mailto:blackfeathercoffee@gmail.com"
           method="post"
           enctype="text/plain"
         >
           <div class="linhaForm">
             <div class="campo">
               <label for="nome">Nome</label>
-              <input
-                type="text"
-                id="nome"
-                name="nome"
-                autocomplete="name"
-                placeholder="Como podemos te chamar?"
-                required
-              />
+              <input type="text" id="nome" name="nome" autocomplete="name"
+                placeholder="Como podemos te chamar?" required />
             </div>
             <div class="campo">
               <label for="email">E-mail</label>
-              <input
-                type="email"
-                id="email"
-                name="email"
-                autocomplete="email"
-                placeholder="voce@exemplo.com"
-                required
-              />
+              <input type="email" id="email" name="email" autocomplete="email"
+                placeholder="voce@exemplo.com" required />
             </div>
           </div>
 
           <div class="linhaForm">
             <div class="campo">
               <label for="telefone">Telefone</label>
-              <input
-                type="tel"
-                id="telefone"
-                name="telefone"
-                autocomplete="tel"
-                placeholder="(11) 90000-0000"
-              />
+              <input type="tel" id="telefone" name="telefone" autocomplete="tel"
+                placeholder="(11) 90000-0000" />
             </div>
             <div class="campo">
               <label for="assunto">Assunto</label>
@@ -130,13 +99,8 @@
 
           <div class="campo">
             <label for="mensagem">Mensagem</label>
-            <textarea
-              id="mensagem"
-              name="mensagem"
-              rows="6"
-              placeholder="Conte para a gente o que você precisa..."
-              required
-            ></textarea>
+            <textarea id="mensagem" name="mensagem" rows="6"
+              placeholder="Conte para a gente o que você precisa..." required></textarea>
           </div>
 
           <div class="campo campoCheck">
@@ -152,7 +116,7 @@
         <aside class="infoContato">
           <div class="blocoInfo">
             <span class="rotulo">Onde estamos</span>
-            <p>Rua lega<br />cafelandia — cafe<br />CEP 4002-8922</p>
+            <p>Rua Lega<br />Cafélandia — Café<br />CEP 4002-8922</p>
           </div>
           <div class="blocoInfo">
             <span class="rotulo">Horário</span>
@@ -161,8 +125,9 @@
           <div class="blocoInfo">
             <span class="rotulo">Contato direto</span>
             <p>
-              <a href="mailto:seuemail@exemplo.com" class="linkTexto">
-                BlackFeather@gmail.com
+
+              <a href="mailto:blackfeathercoffee@gmail.com" class="linkTexto">
+                blackfeathercoffee@gmail.com
                 <span aria-hidden="true">→</span>
               </a>
             </p>
@@ -174,35 +139,30 @@
     <footer class="rodape">
       <div class="rodapeConteudo">
         <div class="rodapeMarca">
-          <img
-            class="marcaIcone"
-            src="../imgs/favicon_io/favicon-32x32.png"
-            alt="Logo BlackFeather"
-          />
+          <img class="marcaIcone" src="../imgs/favicon_io/favicon-32x32.png" alt="Logo BlackFeather" />
           <span class="marcaNome">BlackFeather</span>
           <span class="marcaSub">COFFEE</span>
         </div>
         <p>Um café especial para todas as ocasiões.</p>
-        <a href="#" class="rodapeLink">Encomendas</a>
+
+        <a href="./questionario.html" class="rodapeLink">Encomendas</a>
+
         <div class="redes">
-          <a href="#" aria-label="Instagram">
-            <img src="../imgs/icons/instagram (white).png" alt="" />
-            Instagram
+          <a href="https://instagram.com/blackfeathercoffee" target="_blank" rel="noopener" aria-label="Instagram">
+            <img src="../imgs/icons/instagram (white).png" alt="" /> Instagram
           </a>
-          <a href="#" aria-label="Twitter">
-            <img src="../imgs/icons/twitter (white).png" alt="" />
-            Twitter
+          <a href="https://twitter.com/blackfeather" target="_blank" rel="noopener" aria-label="Twitter">
+            <img src="../imgs/icons/twitter (white).png" alt="" /> Twitter
           </a>
-          <a href="#" aria-label="WhatsApp">
-            <img src="../imgs/icons/whatsapp (white).png" alt="" />
-            WhatsApp
+          <a href="https://wa.me/5511900000000" target="_blank" rel="noopener" aria-label="WhatsApp">
+            <img src="../imgs/icons/whatsapp (white).png" alt="" /> WhatsApp
           </a>
-          <a href="mailto:seuemail@exemplo.com" aria-label="Email">
-            <img src="../imgs/icons/envelope white.png" alt="" />
-            Email
+          <a href="mailto:blackfeathercoffee@gmail.com" aria-label="Email">
+            <img src="../imgs/icons/envelope white.png" alt="" /> Email
           </a>
         </div>
       </div>
+
       <div class="rodapeBase">
         <span class="direitos">© 2026 BlackFeather Coffee</span>
       </div>

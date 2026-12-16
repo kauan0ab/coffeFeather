@@ -74,8 +74,11 @@
   font-weight: 700;
 }
 
-.cardProduto button {
-  display: block;
+.cardProduto button,
+.cardProduto .btnComprar {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   margin: 1rem auto 0;
   padding: 0.9rem 3.5rem;
   font-size: 1.1rem;
@@ -84,11 +87,12 @@
   background: #d46926;
   color: var(--cream);
   font-weight: 600;
-  cursor: pointer;
+  text-decoration: none;
   transition: background 0.3s ease;
 }
 
-.cardProduto button:hover {
+.cardProduto button:hover,
+.cardProduto .btnComprar:hover {
   background: var(--brown);
 }
 
@@ -226,13 +230,15 @@
   font-size: 0.85rem;
   color: #d46926;
 }
+
 .cardProdutoAcoes {
   display: flex;
   gap: 0.5rem;
   margin-top: 1rem;
 }
 
-.cardProdutoAcoes button {
+.cardProdutoAcoes button,
+.cardProdutoAcoes .btnComprar {
   flex: 1;
   margin: 0;
   padding: 0.8rem 1rem;
@@ -249,6 +255,7 @@
   background: #d46926;
   color: var(--cream);
 }
+
 @media (max-width: 1100px) {
   .cardapioConteudo {
     grid-template-columns: 1fr 200px;

@@ -3,38 +3,22 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-      name="description"
-      content="BlackFeather Coffee — descrição da página aqui."
-    />
-    <title>BlackFeather Coffee</title>
+    <meta name="description" content="BlackFeather Coffee — produtos de mais alta qualidade." />
+    <title>Cardápio — BlackFeather Coffee</title>
 
-    <link
-      rel="icon"
-      type="image/x-icon"
-      href="../imgs/NoBackground/Ícone_Branco_de_Pássaro_Minimalista-removebg-preview.png"
-    />
+    <link rel="icon" type="image/x-icon" href="../imgs/NoBackground/Ícone_Branco_de_Pássaro_Minimalista-removebg-preview.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
-      rel="stylesheet"
-    />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet" />
 
     <link rel="stylesheet" href="../css/base.css" />
     <link rel="stylesheet" href="../css/cardapio.css" />
   </head>
 
   <body>
-    <a href="#inicio" class="pularConteudo">Pular para o conteúdo</a>
-
     <header class="topo">
       <a href="./index.html#inicio" class="marca">
-        <img
-          class="marcaIcone"
-          src="../imgs/favicon_io/favicon-32x32.png"
-          alt="Logo BlackFeather"
-        />
+        <img class="marcaIcone" src="../imgs/favicon_io/favicon-32x32.png" alt="Logo BlackFeather" />
         <span class="marcaTexto">
           <span class="marcaNome">BlackFeather</span>
           <span class="marcaSub">COFFEE</span>
@@ -50,7 +34,7 @@
       <nav class="menu" aria-label="Navegação principal">
         <a href="./index.html#inicio">Início</a>
         <a href="./index.html#experiencia">Experiência</a>
-        <a href="./index.html#cardapio">Cardápio</a>
+        <a href="./cardapio.html" aria-current="page">Cardápio</a>
         <a href="./index.html#sobre">Sobre</a>
         <a href="./questionario.html">Contato</a>
       </nav>
@@ -69,14 +53,8 @@
       <section class="secao" id="cardapio">
         <div class="tituloSecao">
           <span class="rotulo">Nosso cardápio</span>
-
-          <h2>Conheça nossos cafés</h2>
-
-          <p>
-            Escolha seu café favorito e aproveite
-            uma experiência especial.
-          </p>
-
+          <h1>Conheça nossos cafés</h1>
+          <p>Escolha seu café favorito e aproveite uma experiência especial.</p>
           <p>
             Precisa de uma encomenda maior? Para uma ocasião especial
             ou seu comércio? Clique no botão abaixo.
@@ -86,7 +64,6 @@
             Pedidos maiores e eventos
             <span aria-hidden="true">→</span>
           </a>
-
           <p class="notaEncomendas">
             Para empresas, festas e eventos a partir de 20 unidades.
           </p>
@@ -94,180 +71,139 @@
 
         <div class="cardapioConteudo">
           <div class="listaProdutos" id="listaProdutos">
+
             <article class="cardProduto" data-tipo="cafe" data-linha="black">
               <span class="badgeCarroChefe">★ mais vendido</span>
-              <img
-                class="cardImagem"
-                src="../imgs/cafe/CafeBlack.jpeg"
-                alt="Café Black, blend da casa"
-              />
-              <h3>Café Black</h3>
+              <a href="./produto.Comprar.html">
+                <img class="cardImagem" src="../imgs/cafe/CafeBlack.jpeg" alt="Café Black, blend da casa" />
+              </a>
+              <h3><a href="./produto.Comprar.html">Café Black</a></h3>
               <p>Origem: Blend da casa</p>
               <p>O café que dá nome à casa — encorpado e marcante.</p>
               <p class="preco">R$ 45,00</p>
               <div class="cardProdutoAcoes">
                 <button type="button" class="btnAdicionar">Adicionar</button>
-                <button type="button" class="btnComprar">Comprar</button>
+                <a href="./produto.Comprar.html" class="btnComprar">Comprar</a>
               </div>
             </article>
 
             <article class="cardProduto" data-tipo="kit" data-linha="black">
               <span class="badgeCarroChefe">★ mais vendido</span>
-              <img
-                class="cardImagem"
-                src="../imgs/cafe/KitCafeBlack.jpeg"
-                alt="Kit Black"
-              />
+              <img class="cardImagem" src="../imgs/cafe/KitCafeBlack.jpeg" alt="Kit Black" />
               <h3>Kit Black</h3>
               <p>2x Café Black + caneca exclusiva + colher + sacolinha com grãos, cartão da empresa + copo de café.</p>
               <p class="preco">R$ 95,00</p>
               <div class="cardProdutoAcoes">
                 <button type="button" class="btnAdicionar">Adicionar</button>
-                <button type="button" class="btnComprar">Comprar</button>
+                <a href="./produto.Comprar.html" class="btnComprar">Comprar</a>
               </div>
             </article>
 
             <article class="cardProduto" data-tipo="cafe" data-linha="premium">
-              <img
-                class="cardImagem"
-                src="../imgs/cafe/CafeBlackWhiteColor.jpeg"
-                alt="Café Amazônia"
-              />
+              <img class="cardImagem" src="../imgs/cafe/CafeBlackWhiteColor.jpeg" alt="Café Black (white version)" />
               <h3>Café Black (white version)</h3>
               <p>Origem: </p>
-              <p>Conheça nosso café black, como uma versao mais acessivel, qualidade tão igual quanto a versão normal.</p>
+              <p>Conheça nosso café black, como uma versão mais acessível, qualidade tão igual quanto a versão normal.</p>
               <p class="preco">R$ 40,00</p>
               <div class="cardProdutoAcoes">
                 <button type="button" class="btnAdicionar">Adicionar</button>
-                <button type="button" class="btnComprar">Comprar</button>
+                <a href="./produto.Comprar.html" class="btnComprar">Comprar</a>
               </div>
             </article>
 
             <article class="cardProduto" data-tipo="cafe" data-linha="tradicional">
-              <img
-                class="cardImagem"
-                src="../imgs/cafe/CafeBlackPremium.jpeg"
-                alt="Café Terra Roxa"
-              />
+              <img class="cardImagem" src="../imgs/cafe/CafeBlackPremium.jpeg" alt="Black premium" />
               <h3>Black premium</h3>
               <p>Origem: Brasil</p>
               <p>Versão premium do café Black, consistente, com os grãos especiais de mais alta qualidade.</p>
               <p class="preco">R$ 38,00</p>
               <div class="cardProdutoAcoes">
                 <button type="button" class="btnAdicionar">Adicionar</button>
-                <button type="button" class="btnComprar">Comprar</button>
+                <a href="./produto.Comprar.html" class="btnComprar">Comprar</a>
               </div>
             </article>
 
             <article class="cardProduto" data-tipo="cafe" data-linha="tradicional">
-              <img
-                class="cardImagem"
-                src="../imgs/cafe/CafeOriginal.jpeg"
-                alt="Café Vulcão"
-              />
+              <img class="cardImagem" src="../imgs/cafe/CafeOriginal.jpeg" alt="Feather original" />
               <h3>Feather original</h3>
               <p>Origem: Guatemala</p>
-              <p>O tradicional café, equilibrado com torra media, otimo para qualquer ocacião.</p>
+              <p>O tradicional café, equilibrado com torra média, ótimo para qualquer ocasião.</p>
               <p class="preco">R$ 35,00</p>
               <div class="cardProdutoAcoes">
                 <button type="button" class="btnAdicionar">Adicionar</button>
-                <button type="button" class="btnComprar">Comprar</button>
+                <a href="./produto.Comprar.html" class="btnComprar">Comprar</a>
               </div>
             </article>
 
             <article class="cardProduto" data-tipo="cafe" data-linha="especial">
-              <img
-                class="cardImagem"
-                src="../imgs/cafe/cafeOriginalWhiteColor.jpeg"
-                alt="Feather Descafeinado"
-              />
+              <img class="cardImagem" src="../imgs/cafe/cafeOriginalWhiteColor.jpeg" alt="Feather original (white version)" />
               <h3>Feather original (white version)</h3>
               <p>Origem: Etiópia</p>
               <p>Notas florais e cítricas — microlote limitado.</p>
               <p class="preco">R$ 52,00</p>
               <div class="cardProdutoAcoes">
                 <button type="button" class="btnAdicionar">Adicionar</button>
-                <button type="button" class="btnComprar">Comprar</button>
+                <a href="./produto.Comprar.html" class="btnComprar">Comprar</a>
               </div>
             </article>
 
             <article class="cardProduto" data-tipo="cafe" data-linha="tradicional">
-              <img
-                class="cardImagem"
-                src="../imgs/cafe/cafeDescafeinado.jpeg"
-                alt="Café Descafeinado"
-              />
+              <img class="cardImagem" src="../imgs/cafe/cafeDescafeinado.jpeg" alt="Café Descafeinado" />
               <h3>Café Descafeinado</h3>
               <p>Origem: Brasil</p>
               <p>Todo o sabor do café, sem a cafeína.</p>
               <p class="preco">R$ 42,00</p>
               <div class="cardProdutoAcoes">
                 <button type="button" class="btnAdicionar">Adicionar</button>
-                <button type="button" class="btnComprar">Comprar</button>
+                <a href="./produto.Comprar.html" class="btnComprar">Comprar</a>
               </div>
             </article>
 
             <article class="cardProduto" data-tipo="cafe" data-linha="especial">
-              <img
-                class="cardImagem"
-                src="../imgs/cafe/CafeDoce.jpeg"
-                alt="Café Doce"
-              />
+              <img class="cardImagem" src="../imgs/cafe/CafeDoce.jpeg" alt="Café Doce" />
               <h3>Café Doce</h3>
               <p>Origem: Blend Especial</p>
               <p>Notas adocicadas naturais e aroma marcante.</p>
               <p class="preco">R$ 39,00</p>
               <div class="cardProdutoAcoes">
                 <button type="button" class="btnAdicionar">Adicionar</button>
-                <button type="button" class="btnComprar">Comprar</button>
+                <a href="./produto.Comprar.html" class="btnComprar">Comprar</a>
               </div>
             </article>
 
             <article class="cardProduto" data-tipo="cafe" data-linha="tradicional">
-              <img
-                class="cardImagem"
-                src="../imgs/cafe/CafeOriginal.jpeg"
-                alt="Café Original"
-              />
+              <img class="cardImagem" src="../imgs/cafe/CafeOriginal.jpeg" alt="Café Original" />
               <h3>Café Original</h3>
               <p>Origem: Brasil</p>
               <p>O clássico tradicional que você conhece.</p>
               <p class="preco">R$ 36,00</p>
               <div class="cardProdutoAcoes">
                 <button type="button" class="btnAdicionar">Adicionar</button>
-                <button type="button" class="btnComprar">Comprar</button>
+                <a href="./produto.Comprar.html" class="btnComprar">Comprar</a>
               </div>
             </article>
 
             <article class="cardProduto" data-tipo="cafe" data-linha="premium">
-              <img
-                class="cardImagem"
-                src="../imgs/cafe/cafeOriginalWhiteColor.jpeg"
-                alt="Café Original White Color"
-              />
+              <img class="cardImagem" src="../imgs/cafe/cafeOriginalWhiteColor.jpeg" alt="Café Original White Color" />
               <h3>Café Original White Color</h3>
               <p>Origem: Brasil</p>
               <p>Torra clara, perfeito para métodos coados.</p>
               <p class="preco">R$ 48,00</p>
               <div class="cardProdutoAcoes">
                 <button type="button" class="btnAdicionar">Adicionar</button>
-                <button type="button" class="btnComprar">Comprar</button>
+                <a href="./produto.Comprar.html" class="btnComprar">Comprar</a>
               </div>
             </article>
 
             <article class="cardProduto" data-tipo="kit" data-linha="especial">
-              <img
-                class="cardImagem"
-                src="../imgs/cafe/kitCafeMarrom.jpeg"
-                alt="Kit Café Marrom"
-              />
+              <img class="cardImagem" src="../imgs/cafe/kitCafeMarrom.jpeg" alt="Kit Café Marrom" />
               <h3>Kit Café Marrom</h3>
               <p>1x Café + caneca + colher + cartão</p>
               <p>Uma opção elegante para presentear.</p>
               <p class="preco">R$ 120,00</p>
               <div class="cardProdutoAcoes">
                 <button type="button" class="btnAdicionar">Adicionar</button>
-                <button type="button" class="btnComprar">Comprar</button>
+                <a href="./produto.Comprar.html" class="btnComprar">Comprar</a>
               </div>
             </article>
           </div>
@@ -298,34 +234,25 @@
     <footer class="rodape">
       <div class="rodapeConteudo">
         <div class="rodapeMarca">
-          <img
-            class="marcaIcone"
-            src="../imgs/favicon_io/favicon-32x32.png"
-            alt="Logo BlackFeather"
-          />
+          <img class="marcaIcone" src="../imgs/favicon_io/favicon-32x32.png" alt="Logo BlackFeather" />
           <span class="marcaNome">BlackFeather</span>
           <span class="marcaSub">COFFEE</span>
         </div>
-
         <p>Um café especial para todas as ocasiões.</p>
         <a href="./questionario.html" class="rodapeLink">Encomendas</a>
 
         <div class="redes">
-          <a href="#" aria-label="Instagram">
-            <img src="../imgs/icons/instagram (white).png" alt="" />
-            Instagram
+          <a href="https://instagram.com/blackfeathercoffee" target="_blank" rel="noopener" aria-label="Instagram">
+            <img src="../imgs/icons/instagram (white).png" alt="" /> Instagram
           </a>
-          <a href="#" aria-label="Twitter">
-            <img src="../imgs/icons/twitter (white).png" alt="" />
-            Twitter
+          <a href="https://twitter.com/blackfeather" target="_blank" rel="noopener" aria-label="Twitter">
+            <img src="../imgs/icons/twitter (white).png" alt="" /> Twitter
           </a>
-          <a href="#" aria-label="WhatsApp">
-            <img src="../imgs/icons/whatsapp (white).png" alt="" />
-            WhatsApp
+          <a href="https://wa.me/5511900000000" target="_blank" rel="noopener" aria-label="WhatsApp">
+            <img src="../imgs/icons/whatsapp (white).png" alt="" /> WhatsApp
           </a>
-          <a href="mailto:seuemail@exemplo.com" aria-label="Email">
-            <img src="../imgs/icons/envelope white.png" alt="" />
-            Email
+          <a href="mailto:blackfeathercoffee@gmail.com" aria-label="Email">
+            <img src="../imgs/icons/envelope white.png" alt="" /> Email
           </a>
         </div>
       </div>

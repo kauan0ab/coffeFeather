@@ -109,7 +109,6 @@ for (let i = 0; i < botoesLinha.length; i++) {
     aplicarFiltros();
   });
 }
-
 for (let i = 0; i < cards.length; i++) {
   const card = cards[i];
   const btnAdicionar = card.querySelector(".btnAdicionar");
@@ -124,6 +123,5 @@ for (let i = 0; i < cards.length; i++) {
     window.location.href = "./carrinho.html";
   });
 }
-
 aplicarFiltros();
 atualizarContador();
